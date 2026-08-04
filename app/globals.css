@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: #0a0a0b;
+  color: #f5f3ee;
+  overflow-x: clip;
+}
+
+::selection {
+  background: #ff5a1f;
+  color: #0a0a0b;
+}
+
+.grain {
+  background-image: radial-gradient(#ffffff08 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.hero-heading {
+  background: linear-gradient(180deg, #f5f3ee 0%, #8a8780 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #ff5a1f;
+  border-radius: 3px;
+}
